@@ -1,0 +1,178 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document xmlns:p="property" xmlns:r="reflection" Id="I7OUnRPjpZdMjwSspnfZhF" LanguageVersion="2025.7.0" Version="0.128">
+  <NugetDependency Id="MRzn4XZudtzMjfMXAVrKXK" Location="VL.CoreLib" Version="2025.7.0" />
+  <Patch Id="OoQS4u3r6tdMd4mtheNKlE">
+    <Canvas Id="DHYpkGZnbDQOEZs6ereUOT" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
+    <!--
+
+    ************************ Application ************************
+
+-->
+    <Node Name="Application" Bounds="100,100" Id="KoZf966M8S4NeL8oX6Xh5y">
+      <p:NodeReference>
+        <Choice Kind="ContainerDefinition" Name="Process" />
+        <CategoryReference Kind="Category" Name="Primitive" />
+      </p:NodeReference>
+      <Patch Id="VRAzfUThKdxNim0CStASin">
+        <Canvas Id="UX94IdxeKGqPTTVEMSpCQ6" CanvasType="Group">
+          <Node Bounds="422,280,145,19" Id="GesLv9YRm6SOEAxaAcyFNS">
+            <p:NodeReference LastCategoryFullName="VL.RecordTexture" LastDependency="VL.RecordTexture.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <Choice Kind="ProcessAppFlag" Name="OfflineRecorder" />
+            </p:NodeReference>
+            <Pin Id="IaB33I9bk3pNwetJ8cPYX3" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="JjaUugpGH7CP6RXEovA1Qf" Name="Texture Input" Kind="InputPin" />
+            <Pin Id="AvCG96kEeCtN0YkC5MmrXv" Name="FPS" Kind="InputPin" />
+            <Pin Id="SrXuVFDQAQeN9QirdhFOcy" Name="Record" Kind="InputPin" />
+            <Pin Id="IU9kB6z3xY3O0D71HhNJ0v" Name="Reset" Kind="InputPin" />
+            <Pin Id="BhMJKLU3THiOWjpWBsVvMI" Name="Folder" Kind="InputPin" />
+            <Pin Id="FXNBlKephblLeoxuawqiYP" Name="File Name" Kind="InputPin" DefaultValue="render_" />
+            <Pin Id="NCNfPoWUb9XMHofLiXK2Xs" Name="Image File Type" Kind="InputPin" DefaultValue="Jpg" />
+            <Pin Id="DTDpMmt8o5nMS4qnxnY2ZR" Name="Target Format" Kind="InputPin" />
+            <Pin Id="MRR03PxiwwOOPXJqvRiXMz" Name="Frame" Kind="OutputPin" />
+            <Pin Id="DCtjt2LETabQGrzyvzj6K4" Name="Time" Kind="OutputPin" />
+            <Pin Id="QioIjch0MBiO3jf4KURrVu" Name="Last Period" Kind="OutputPin" />
+          </Node>
+          <Pad Id="TMDolaqa6OpNZMBy7LLY5L" Comment="Folder" Bounds="504,240,233,15" ShowValueBox="true" isIOBox="true" Value="D:\PROJECTS\tmp-to-delete">
+            <p:TypeAnnotation LastCategoryFullName="IO" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="Path" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:pathtype p:Assembly="VL.Core" p:Type="VL.Core.PathType">Directory</p:pathtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Node Bounds="422,170,105,19" Id="R88reQJwFltQDTbxHAuKgh">
+            <p:NodeReference LastCategoryFullName="Stride.Textures.Source" LastDependency="VL.Stride.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <Choice Kind="ProcessAppFlag" Name="SkiaTexture" />
+            </p:NodeReference>
+            <Pin Id="CLqRspoxee4Oov61x7WmoZ" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="J40Hwq1CJCsNkqPiyHxvWr" Name="Input" Kind="InputPin" />
+            <Pin Id="BzcdFdngZ7NLkdRtHmNgOA" Name="Size" Kind="InputPin" />
+            <Pin Id="FUKHkjUB0dYPxeok2lBV6u" Name="Space" Kind="InputPin" />
+            <Pin Id="AcC5oNzktG2Owu9p3NoDyA" Name="Clear" Kind="InputPin" />
+            <Pin Id="UviHBJR7lUFOS7GjxLCk6d" Name="Clear Color" Kind="InputPin" />
+            <Pin Id="RkrqDbc9GtSLnBD22suup6" Name="Format" Kind="InputPin" />
+            <Pin Id="JP3EV6113LUOWXSfpS8NDO" Name="Output" Kind="OutputPin" />
+          </Node>
+          <Node Bounds="422,120,105,19" Id="HxGIb3F8fziPlNhoHAAZei">
+            <p:NodeReference LastCategoryFullName="Graphics.Skia.Layers.Text" LastDependency="VL.Skia.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <CategoryReference Kind="Category" Name="Text" NeedsToBeDirectParent="true">
+                <p:OuterCategoryReference Kind="Category" Name="Layers" NeedsToBeDirectParent="true" />
+              </CategoryReference>
+              <Choice Kind="ProcessAppFlag" Name="Text" />
+            </p:NodeReference>
+            <Pin Id="E4BYnrgYMWrPoTNn5QEv5Z" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="HuRWbRmft34QNoOpjbpEgK" Name="Position" Kind="InputPin" />
+            <Pin Id="H1aVa5QaPc7QCuQey7iUYj" Name="Size" Kind="InputPin" />
+            <Pin Id="RrEKxyJEAHpMSvmNJmriTJ" Name="Anchor" Kind="InputPin" />
+            <Pin Id="UQXkKaISbXdMkbt5iXx5xa" Name="Text" Kind="InputPin" />
+            <Pin Id="ONliC5QHsSRNaUwuTRZEiG" Name="Paint" Kind="InputPin" />
+            <Pin Id="FcZQGQwtpCKLPrXZaqIbYk" Name="Enabled" Kind="InputPin" />
+            <Pin Id="NGrWXtjg4lcNSVBniLzeqN" Name="Output" Kind="OutputPin" />
+            <Pin Id="BfgQPM63AM9MSpFPhL2REC" Name="Baseline Position" Kind="OutputPin" />
+          </Node>
+          <Pad Id="I96Dk6iraYHLIV9576U8oK" Comment="" Bounds="245,410,190,132" ShowValueBox="true" isIOBox="true" />
+          <Node Bounds="502,80,165,19" Id="VvBdgry70MnPCAGGNQNEwS">
+            <p:NodeReference LastCategoryFullName="Graphics.Skia.Text" LastDependency="VL.Skia.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <Choice Kind="ProcessAppFlag" Name="FontAndParagraph" />
+            </p:NodeReference>
+            <Pin Id="QBNrFw9GHwsLGnz1plnaug" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="SByE3wV2vAmORN0CUtdVe7" Name="Input" Kind="InputPin" />
+            <Pin Id="Obth8PNHdwDQBmHQnhP22l" Name="Family Name" Kind="InputPin" />
+            <Pin Id="HGO58bBJAaQMl5P6cMrgu1" Name="Style" Kind="InputPin" />
+            <Pin Id="R31lVbkxZkTMdo1jGYyKcE" Name="Size" Kind="InputPin" />
+            <Pin Id="FBkVFb94Rz2MHLd9L6f2Nh" Name="Color" Kind="InputPin" />
+            <Pin Id="BTnocGljHTgQWnPTOXKi15" Name="Line Height in em" Kind="InputPin" />
+            <Pin Id="VxyhM7Ny7QbLytLXB8W6ex" Name="Horizontal Alignment" Kind="InputPin" DefaultValue="Center" />
+            <Pin Id="Us1UKzhALo7NKv37t4awqg" Name="Vertical Alignment" Kind="InputPin" DefaultValue="Center" />
+            <Pin Id="H85R52TnFubOqA0FWvDFlu" Name="Show Helpers" Kind="InputPin" />
+            <Pin Id="NDyLdFdbEhnNsfMXmOhO6J" Name="Output" Kind="OutputPin" />
+          </Node>
+          <Pad Id="IL1KozTExkfQZeXgGZRrvi" SlotId="R88OCHJqDzFNr5yxXr53T5" Bounds="424,340" />
+          <Pad Id="KuzFFuMiSyyMDgNk3RrcGa" SlotId="R88OCHJqDzFNr5yxXr53T5" Bounds="484,-51" />
+          <Node Bounds="482,-30,55,19" Id="IY2s0RVj4aIOScQYYong1V">
+            <p:NodeReference LastCategoryFullName="System.Conversion" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <Choice Kind="OperationCallFlag" Name="ToString" />
+            </p:NodeReference>
+            <Pin Id="NPnhjTPfs0vNe2lzpbJMh3" Name="Input" Kind="InputPin" />
+            <Pin Id="KGoSas8rNoAMbG7wtx4kEq" Name="Result" Kind="OutputPin" />
+          </Node>
+          <Pad Id="GVB43GSYmqhLDuu3UwoJvJ" SlotId="Oulsb1JmwU1NWuNQQZHTfn" Bounds="494,370" />
+          <Pad Id="PDrSqFUj5mhNjOyjPWJ7nq" SlotId="Oulsb1JmwU1NWuNQQZHTfn" Bounds="584,-65" />
+          <Node Bounds="482,40,65,19" Id="NZG175ca9BAN6Sn5KRontQ">
+            <p:NodeReference LastCategoryFullName="Math" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <Choice Kind="OperationCallFlag" Name="+" />
+            </p:NodeReference>
+            <Pin Id="GBdwdIfgWXwPQE6N3s5hEj" Name="Input" Kind="InputPin" />
+            <Pin Id="RkdPrZYwO9nPt9ssTOrzTG" Name="Input 2" Kind="InputPin" DefaultValue="    " />
+            <Pin Id="IozmrjvQ9zjLYfwSrIYEyZ" Name="Output" Kind="OutputPin" />
+            <Pin Id="EvDrrOwvGAkMGRgaAnN1to" Name="Input 3" Kind="InputPin" />
+            <Pin Id="DNtAm63PozZNTwmPAA2Jtu" Name="Input 4" Kind="InputPin" />
+          </Node>
+          <Node Bounds="582,-39,55,19" Id="Qz2yLmYq6dnQFFSoSOhXdM">
+            <p:NodeReference LastCategoryFullName="System.Conversion" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <Choice Kind="OperationCallFlag" Name="ToString" />
+            </p:NodeReference>
+            <Pin Id="TpMtqEOZEjlNtSDNY0Ylzp" Name="Input" Kind="InputPin" />
+            <Pin Id="AdLEHGgOeRmOhGR4jZRc7v" Name="Result" Kind="OutputPin" />
+          </Node>
+          <Node Bounds="482,1,50,26" Id="OIc2374cNpjONYXqFXrNq2">
+            <p:NodeReference LastCategoryFullName="Primitive.String" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <Choice Kind="OperationCallFlag" Name="PadLeft (Char)" />
+            </p:NodeReference>
+            <Pin Id="RzwCkcq4jJrLoCav587qmf" Name="Input" Kind="StateInputPin" />
+            <Pin Id="QZAacZ2W6LsPu39lW81FQ2" Name="Total Width" Kind="InputPin" DefaultValue="4" />
+            <Pin Id="Ba9HHAahdtZLXpyDpmR1LK" Name="Padding Char" Kind="InputPin" DefaultValue="0" />
+            <Pin Id="IVLSBGRGPTQMmy9Rcl7d4i" Name="Output" Kind="StateOutputPin" />
+          </Node>
+          <Pad Id="APKddsK5eXpLtLCX5Ask2A" Comment="FPS" Bounds="444,210,35,15" ShowValueBox="true" isIOBox="true" Value="30">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="Float32" />
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="ClWooAIOesRMqBALw3cAsz" Comment="Record" Bounds="586,180,35,35" ShowValueBox="true" isIOBox="true" Value="False">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="ImmutableTypeFlag" Name="Boolean" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:buttonmode p:Assembly="VL.UI.Forms" p:Type="VL.HDE.PatchEditor.Editors.ButtonModeEnum">Toggle</p:buttonmode>
+            </p:ValueBoxSettings>
+          </Pad>
+        </Canvas>
+        <Patch Id="GHriuEfsNvcQT1JgcQKjWP" Name="Create" />
+        <Patch Id="H08s992prtDP6UXG3iHmLp" Name="Update" />
+        <ProcessDefinition Id="JLliSLHAulRLpspHpHadkb">
+          <Fragment Id="J0FZP1fvb87L5d1tNvOORo" Patch="GHriuEfsNvcQT1JgcQKjWP" Enabled="true" />
+          <Fragment Id="QVRXHUzJAfkOWciALoWvAL" Patch="H08s992prtDP6UXG3iHmLp" Enabled="true" />
+        </ProcessDefinition>
+        <Link Id="Kx2YueGoXAINXzKMiT0GmP" Ids="TMDolaqa6OpNZMBy7LLY5L,BhMJKLU3THiOWjpWBsVvMI" />
+        <Link Id="TzcRg4LY0EQOpNvpz6GU0b" Ids="JP3EV6113LUOWXSfpS8NDO,JjaUugpGH7CP6RXEovA1Qf" />
+        <Link Id="FVrSbNZ1RMPQJYBvD51YiM" Ids="NGrWXtjg4lcNSVBniLzeqN,J40Hwq1CJCsNkqPiyHxvWr" />
+        <Link Id="QfFL0y1U4B4LvIinVWFR1N" Ids="JP3EV6113LUOWXSfpS8NDO,I96Dk6iraYHLIV9576U8oK" />
+        <Link Id="J8bzUtLYiIGOlmuvNpygTb" Ids="NDyLdFdbEhnNsfMXmOhO6J,ONliC5QHsSRNaUwuTRZEiG" />
+        <Slot Id="R88OCHJqDzFNr5yxXr53T5" Name="Frame" />
+        <Link Id="KDL6MGRaqdTPusOiXmN2SI" Ids="MRR03PxiwwOOPXJqvRiXMz,IL1KozTExkfQZeXgGZRrvi" />
+        <Link Id="MKNNjWxCKK0OsxDdCYcyAN" Ids="KuzFFuMiSyyMDgNk3RrcGa,NPnhjTPfs0vNe2lzpbJMh3" />
+        <Slot Id="Oulsb1JmwU1NWuNQQZHTfn" Name="Time" />
+        <Link Id="K2XmuURDBNoLvtLUOdQJD1" Ids="DCtjt2LETabQGrzyvzj6K4,GVB43GSYmqhLDuu3UwoJvJ" />
+        <Link Id="IwY4jzWZRxmMnCQ2jAkhlQ" Ids="KGoSas8rNoAMbG7wtx4kEq,RzwCkcq4jJrLoCav587qmf" />
+        <Link Id="JUFTVFbxHMCMtnNVoHrGYv" Ids="PDrSqFUj5mhNjOyjPWJ7nq,TpMtqEOZEjlNtSDNY0Ylzp" />
+        <Link Id="AHzsEXak8oLNUi2dZWI3IT" Ids="IozmrjvQ9zjLYfwSrIYEyZ,UQXkKaISbXdMkbt5iXx5xa" />
+        <Link Id="KBpw8WbuXvOML3R5SSQY9Q" Ids="AdLEHGgOeRmOhGR4jZRc7v,EvDrrOwvGAkMGRgaAnN1to" />
+        <Link Id="KekEuWzoFfFPE31pBsMARk" Ids="IVLSBGRGPTQMmy9Rcl7d4i,GBdwdIfgWXwPQE6N3s5hEj" />
+        <Link Id="Ro2xGoAThinOa0bGfCUmJC" Ids="APKddsK5eXpLtLCX5Ask2A,AvCG96kEeCtN0YkC5MmrXv" />
+        <Link Id="DdClKgLklhhQVx03CbAXRy" Ids="ClWooAIOesRMqBALw3cAsz,SrXuVFDQAQeN9QirdhFOcy" />
+      </Patch>
+    </Node>
+  </Patch>
+  <NugetDependency Id="PjPGOpLk9SCLBRGQWFEeiW" Location="VL.RecordTexture" Version="0.0.0" />
+  <NugetDependency Id="Rn2eUVsZJkbMPuh7tzCoY4" Location="VL.Skia" Version="2025.7.0" />
+  <NugetDependency Id="Vhs8WsFjpSPQGTSgJgCGjC" Location="VL.Stride" Version="2025.7.0" />
+</Document>
